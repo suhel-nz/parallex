@@ -1,0 +1,22 @@
+# Local env
+.env
+.env.local
+
+# Node
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Supabase local CLI state
+supabase/.temp/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS
+.DS_Store

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Parallex logo</title>
+  <desc id="desc">Offset viewpoints converging through a luminous intelligence lens.</desc>
+  <defs>
+    <linearGradient id="edge" x1="9" y1="7" x2="55" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c8f1e7"/>
+      <stop offset="0.45" stop-color="#4db49e"/>
+      <stop offset="1" stop-color="#176b5d"/>
+    </linearGradient>
+    <radialGradient id="lens" cx="35%" cy="30%" r="72%">
+      <stop offset="0" stop-color="#f4f0e8"/>
+      <stop offset="0.46" stop-color="#9fdcca"/>
+      <stop offset="1" stop-color="#4db49e"/>
+    </radialGradient>
+    <filter id="glow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="1.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#101212"/>
+  <path
+    d="M11 18.2C20.8 10.7 31.7 8.8 44 12.6c-10.6 2.5-18.3 7.5-23 15.1"
+    fill="none"
+    stroke="#f4f0e8"
+    stroke-linecap="round"
+    stroke-width="3"
+    opacity="0.88"
+  />
+  <path
+    d="M12.4 44.7c10.1 7.1 21.4 8.4 33.9 3.8-11.4-1.8-19.8-6.6-25.1-14.5"
+    fill="none"
+    stroke="#7ad1bf"
+    stroke-linecap="round"
+    stroke-width="3"
+  />
+  <path
+    d="M18.1 31.9h27.4"
+    fill="none"
+    stroke="url(#edge)"
+    stroke-linecap="round"
+    stroke-width="4.6"
+  />
+  <circle cx="47.8" cy="31.9" r="9.6" fill="url(#lens)" filter="url(#glow)"/>
+  <circle cx="47.8" cy="31.9" r="13.2" fill="none" stroke="url(#edge)" stroke-width="2.4"/>
+  <circle cx="12.5" cy="18.1" r="3.4" fill="#c8f1e7"/>
+  <circle cx="12.5" cy="44.6" r="3.4" fill="#4db49e"/>
+  <circle cx="20.3" cy="31.9" r="3.4" fill="#f4f0e8"/>
+  <path
+    d="M42.6 26.7 53.1 37.2M53.1 26.7 42.6 37.2"
+    fill="none"
+    stroke="#101212"
+    stroke-linecap="round"
+    stroke-width="2.4"
+    opacity="0.82"
+  />
+</svg>
